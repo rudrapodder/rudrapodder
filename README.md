@@ -37,8 +37,8 @@
   <a href="https://ig.me/m/rudra_podder_" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @rudra_podder_" />
   </a>
-  <a href="mailto:ayanokojikiyotaka1980@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail ayanokojikiyotaka1980@gmail.com" />
+  <a href="mailto:rudrapodder2008@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail rudrapodder2008@gmail.com" />
   </a>
   <a href="https://podderrudra969.github.io/rudraedits/" target="_blank">
     <img src="https://img.shields.io/badge/Website-111115?style=for-the-badge&logo=safari&logoColor=white" alt="Rudra Edits Website" />
