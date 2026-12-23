@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/rudrapodder">
-    <img src="https://img.shields.io/badge/FOLLOW_%40PODDERRUDRA969-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Follow @rudrapodder" />
+    <img src="https://img.shields.io/badge/FOLLOW_%40RUDRAPODDER-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Follow @rudrapodder" />
   </a>
   &nbsp;
   <a href="https://podderrudra969.github.io/rudraedits/">
