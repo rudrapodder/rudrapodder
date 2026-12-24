@@ -65,13 +65,13 @@
 ## GitHub Stats:
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudrapodder&layout=compact&bg_color=ffffff&title_color=2f80ed&text_color=434d58&border_color=e4e2e2" alt="Most Used Languages" height="170" />
+  <img src="./assets/top-langs.svg" alt="Most Used Languages" height="170" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=rudrapodder&show_icons=true&bg_color=ffffff&title_color=2f80ed&icon_color=4c71f2&text_color=434d58&border_color=e4e2e2" alt="Rudra Podder's GitHub Stats" height="170" />
+  <img src="./assets/github-stats.svg" alt="Rudra Podder's GitHub Stats" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rudrapodder&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=FB8C00&fire=FB8C00&currStreakNum=151515&sideNums=151515&currStreakLabel=FB8C00&sideLabels=151515&dates=464646" alt="GitHub Streak" />
+  <img src="./assets/github-streak.svg" alt="GitHub Streak" />
 </p>
 
 ---
