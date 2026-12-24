@@ -11,9 +11,11 @@ on:
   workflow_dispatch:
 
 permissions:
-    concurrency:
-      group: refresh-stats
-   cancel-in-progress: false
+  contents: write
+
+concurrency:
+  group: refresh-stats
+  cancel-in-progress: false
          
  
  
