@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="165" viewBox="0 0 360 165" role="img" aria-label="Most Used Languages">
+  <rect x="0.5" y="0.5" width="359" height="164" rx="8" fill="#ffffff" stroke="#e4e2e2"/>
+  <text x="25" y="34" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="600" fill="#2f80ed">Most Used Languages</text>
+  <clipPath id="barClip"><rect x="25" y="52" width="310" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#barClip)">
+    <rect x="25" y="52" width="310" height="8" fill="#f1f5f9"/>
+    
+  </g>
+  <text x="25" y="88" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#64748b">No language data yet</text>
+</svg>
