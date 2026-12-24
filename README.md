@@ -65,13 +65,13 @@
 ## GitHub Stats:
 
 <p align="center">
-  <img src="./assets/top-langs.svg" alt="Most Used Languages" height="170" />
+  <img src="./assets/top-langs.svg?v=1" alt="Most Used Languages" height="170" />
   &nbsp;
-  <img src="./assets/github-stats.svg" alt="Rudra Podder's GitHub Stats" height="170" />
+  <img src="./assets/github-stats.svg?v=1" alt="Rudra Podder's GitHub Stats" height="170" />
 </p>
 
 <p align="center">
-  <img src="./assets/github-streak.svg" alt="GitHub Streak" />
+  <img src="./assets/github-streak.svg?v=1" alt="GitHub Streak" />
 </p>
 
 ---
